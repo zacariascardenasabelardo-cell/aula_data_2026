@@ -1,5 +1,5 @@
 """Punto de entrada de AULADATA."""
-from cli import ejecutar_menu
+from auladata.cli import ejecutar_menu
 
 def main():
     ejecutar_menu()
